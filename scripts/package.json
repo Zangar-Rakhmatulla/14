@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
+    "@raydium-io/raydium-sdk-v2": "^0.2.85-alpha",
     "@solana/spl-token": "^0.4.15",
     "@solana/web3.js": "^1.99.0",
     "tsx": "^4.23.15",
