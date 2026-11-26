@@ -100,7 +100,7 @@ async function main() {
     connection,
     cluster: "devnet",
     disableFeatureCheck: true,
-    disableLoadToken: false,
+    disableLoadToken: true,
   });
 
   const poolInfo: any = {
